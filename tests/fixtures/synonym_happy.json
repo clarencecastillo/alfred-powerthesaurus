@@ -1,0 +1,114 @@
+{
+ "data": {
+  "thesauruses": {
+   "totalCount": 100,
+   "pageInfo": {
+    "hasNextPage": true,
+    "hasPreviousPage": false,
+    "startCursor": "a",
+    "endCursor": "b",
+    "__typename": "PageInfo"
+   },
+   "edges": [
+    {
+     "node": {
+      "_type": "COMMON",
+      "id": "127925",
+      "isPinned": null,
+      "targetTerm": {
+       "id": "2580",
+       "name": "joyful",
+       "slug": "joyful",
+       "counters": {
+        "rhymes": 1,
+        "broader": 9,
+        "related": 65,
+        "similar": 9,
+        "antonyms": 1760,
+        "examples": 18,
+        "narrower": 2,
+        "synonyms": 2076,
+        "sentences": 30,
+        "sound_like": 5,
+        "definitions": 4,
+        "power_definitions": 1,
+        "inflected_definitions": 0
+       },
+       "isFavorite": null,
+       "__typename": "Term"
+      },
+      "relations": {
+       "tags": [
+        "joy",
+        "merry"
+       ],
+       "parts_of_speech": [
+        1
+       ]
+      },
+      "rating": 205,
+      "vote": null,
+      "votes": {
+       "up": 1,
+       "down": 0,
+       "votes": 1
+      },
+      "__typename": "Thesaurus"
+     },
+     "cursor": "c127925",
+     "__typename": "ThesaurusesEdge"
+    },
+    {
+     "node": {
+      "_type": "COMMON",
+      "id": "127921",
+      "isPinned": null,
+      "targetTerm": {
+       "id": "1129",
+       "name": "glad",
+       "slug": "glad",
+       "counters": {
+        "rhymes": 1,
+        "broader": 9,
+        "related": 65,
+        "similar": 9,
+        "antonyms": 1026,
+        "examples": 18,
+        "narrower": 2,
+        "synonyms": 1861,
+        "sentences": 30,
+        "sound_like": 5,
+        "definitions": 4,
+        "power_definitions": 1,
+        "inflected_definitions": 0
+       },
+       "isFavorite": null,
+       "__typename": "Term"
+      },
+      "relations": {
+       "tags": [
+        "joy",
+        "emotion",
+        "merry"
+       ],
+       "parts_of_speech": [
+        1
+       ]
+      },
+      "rating": 173,
+      "vote": null,
+      "votes": {
+       "up": 1,
+       "down": 0,
+       "votes": 1
+      },
+      "__typename": "Thesaurus"
+     },
+     "cursor": "c127921",
+     "__typename": "ThesaurusesEdge"
+    }
+   ],
+   "__typename": "ThesaurusConnection"
+  }
+ }
+}

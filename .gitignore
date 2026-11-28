@@ -2,8 +2,9 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-/src/lib
-/src/workflow
+/.venv
 /venv
+.pytest_cache/
 
 .python-version
+.DS_Store

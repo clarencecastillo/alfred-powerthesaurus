@@ -96,7 +96,7 @@
 				<key>argumenttype</key>
 				<integer>0</integer>
 				<key>escaping</key>
-				<integer>102</integer>
+				<integer>0</integer>
 				<key>keyword</key>
 				<string>pows</string>
 				<key>queuedelaycustom</key>
@@ -110,9 +110,9 @@
 				<key>runningsubtext</key>
 				<string>Searching synonyms for '{query}'</string>
 				<key>script</key>
-				<string>/usr/bin/python powerthesaurus.py "synonym {query}"</string>
+				<string>/usr/bin/python3 powerthesaurus.py synonym "$1"</string>
 				<key>scriptargtype</key>
-				<integer>0</integer>
+				<integer>1</integer>
 				<key>scriptfile</key>
 				<string></string>
 				<key>subtext</key>
@@ -164,7 +164,7 @@
 				<key>argumenttype</key>
 				<integer>0</integer>
 				<key>escaping</key>
-				<integer>102</integer>
+				<integer>0</integer>
 				<key>keyword</key>
 				<string>powa</string>
 				<key>queuedelaycustom</key>
@@ -178,9 +178,9 @@
 				<key>runningsubtext</key>
 				<string>Searching antonyms for '{query}'</string>
 				<key>script</key>
-				<string>/usr/bin/python powerthesaurus.py "antonym {query}"</string>
+				<string>/usr/bin/python3 powerthesaurus.py antonym "$1"</string>
 				<key>scriptargtype</key>
-				<integer>0</integer>
+				<integer>1</integer>
 				<key>scriptfile</key>
 				<string></string>
 				<key>subtext</key>
@@ -234,7 +234,7 @@
 		</dict>
 	</dict>
 	<key>version</key>
-	<string>2.0</string>
+	<string>3.0.0</string>
 	<key>webaddress</key>
 	<string></string>
 </dict>

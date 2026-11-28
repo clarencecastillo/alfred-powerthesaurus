@@ -1,12 +1,18 @@
 # Power Thesaurus Search for Alfred #
 
-Search for synonyms and antonyms on [Power Thesaurus](https://www.powerthesaurus.org) from [Alfred 4](https://www.alfredapp.com/).
+Search for synonyms and antonyms on [Power Thesaurus](https://www.powerthesaurus.org) from [Alfred 5](https://www.alfredapp.com/).
 
 ![](demo.gif "")
 
 ## Installation ##
 
-Get Power Thesaurus for Alfred from [GitHub](https://github.com/clarencecastillo/alfred-powerthesaurus/releases) or [Packal](http://www.packal.org/workflow/powerthesaurus-search).
+Requirements:
+- [Alfred 5](https://www.alfredapp.com/) with the Powerpack
+- Python 3 at `/usr/bin/python3`. macOS no longer ships Python 2, and `/usr/bin/python3` comes with the Xcode Command Line Tools (macOS offers to install them the first time the workflow runs, or run `xcode-select --install`). Nothing else needs installing.
+
+Download the latest `PowerThesaurus-x.x.x.alfredworkflow` from [GitHub](https://github.com/clarencecastillo/alfred-powerthesaurus/releases) and open it to import it into Alfred.
+
+The workflow checks GitHub for a newer release once a day and shows an "Update available" entry on top of the results; press `⌘+↩` on it to open the download page.
 
 ## Usage ##
 
@@ -26,7 +32,15 @@ Resulting synonyms or antonyms will be sequentially listed according to user rat
 
 ## Development ##
 
-Use the `init.sh` script to install the required dependencies inside the `src` folder. When you're ready to test or export, copy the entire `src` folder to the existing workflow directory.
+There is nothing to install for the workflow itself: it uses only the Python standard library. To run the tests:
+
+```sh
+/usr/bin/python3 -m venv .venv
+.venv/bin/pip install pytest
+.venv/bin/pytest
+```
+
+The tests replay recorded API answers; `tests/test_live.py` makes one real request and is skipped when the API is unreachable. See [AGENTS.md](AGENTS.md) for the layout and how to try the script filter by hand.
 
 ## Troubleshooting ##
 
@@ -34,7 +48,7 @@ Use the `init.sh` script to install the required dependencies inside the `src` f
 If you're having SSL issues, try temporarily disabling it by setting the workflow environment variable `ALFRED_PT_SSL_VERIFICATION` to `False`. This will bypass SSL verification as a workaround while waiting for the SSL certificate to be rectified. You can check Power Thesaurus's SSL certificate status [here](https://www.sslshopper.com/ssl-checker.html#hostname=api.powerthesaurus.org). Be sure to set it back to `True` when all's green.
 
 #### Other Errors
-For other errors, please open an issue describing how you got the error and together with the logs from `Alfred > Workflows > Debugging Mode` if possible. There's no proper error handling in place yet, so we'll have to troubleshoot things this way for now.
+For other errors, please open an issue describing how you got the error and together with the logs from `Alfred > Workflows > Debugging Mode` if possible. Errors from the API (for example its firewall refusing a request) are shown as an entry in the result list.
 
 
 ## Related Links ##
@@ -45,11 +59,9 @@ For other errors, please open an issue describing how you got the error and toge
 
 ## Releases ##
 
-There's probably a smarter way to do this, but when preparing a new release, don't forget to:
-
-1. Bump `version` file
-2. Bump the exported workflow following the format `PowerThesaurus-x.x.x.alfredworkflow`
-3. Bump `alfredworkflow.version` field in `metadata.json` or just re-export the entire `metadata.json` from `Alfred > Workflows`
+1. Bump the version in `src/version`, `metadata.json` and the top-level `version` key of `src/info.plist` (a test checks they agree).
+2. Run `scripts/build.sh` to create `PowerThesaurus-x.x.x.alfredworkflow` and commit it in place of the old one.
+3. Publish it as a GitHub release tagged `vx.x.x` (the update check reads the latest release tag).
 
 ## Licensing ##
 

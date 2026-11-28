@@ -1,0 +1,110 @@
+{
+ "data": {
+  "thesauruses": {
+   "totalCount": 40,
+   "pageInfo": {
+    "hasNextPage": true,
+    "hasPreviousPage": false,
+    "startCursor": "a",
+    "endCursor": "b",
+    "__typename": "PageInfo"
+   },
+   "edges": [
+    {
+     "node": {
+      "_type": "COMMON",
+      "id": "9001",
+      "isPinned": null,
+      "targetTerm": {
+       "id": "700",
+       "name": "sad",
+       "slug": "sad",
+       "counters": {
+        "rhymes": 1,
+        "broader": 9,
+        "related": 65,
+        "similar": 9,
+        "antonyms": 800,
+        "examples": 18,
+        "narrower": 2,
+        "synonyms": 900,
+        "sentences": 30,
+        "sound_like": 5,
+        "definitions": 4,
+        "power_definitions": 1,
+        "inflected_definitions": 0
+       },
+       "isFavorite": null,
+       "__typename": "Term"
+      },
+      "relations": {
+       "tags": [],
+       "parts_of_speech": [
+        1
+       ]
+      },
+      "rating": 90,
+      "vote": null,
+      "votes": {
+       "up": 1,
+       "down": 0,
+       "votes": 1
+      },
+      "__typename": "Thesaurus"
+     },
+     "cursor": "c9001",
+     "__typename": "ThesaurusesEdge"
+    },
+    {
+     "node": {
+      "_type": "COMMON",
+      "id": "9002",
+      "isPinned": null,
+      "targetTerm": {
+       "id": "701",
+       "name": "unhappy",
+       "slug": "unhappy",
+       "counters": {
+        "rhymes": 1,
+        "broader": 9,
+        "related": 65,
+        "similar": 9,
+        "antonyms": 600,
+        "examples": 18,
+        "narrower": 2,
+        "synonyms": 700,
+        "sentences": 30,
+        "sound_like": 5,
+        "definitions": 4,
+        "power_definitions": 1,
+        "inflected_definitions": 0
+       },
+       "isFavorite": null,
+       "__typename": "Term"
+      },
+      "relations": {
+       "tags": [
+        "emotion"
+       ],
+       "parts_of_speech": [
+        1,
+        4
+       ]
+      },
+      "rating": 80,
+      "vote": null,
+      "votes": {
+       "up": 1,
+       "down": 0,
+       "votes": 1
+      },
+      "__typename": "Thesaurus"
+     },
+     "cursor": "c9002",
+     "__typename": "ThesaurusesEdge"
+    }
+   ],
+   "__typename": "ThesaurusConnection"
+  }
+ }
+}
