@@ -1,8 +1,8 @@
 # Power Thesaurus Search for Alfred #
 
-> **Retired (Nov 2026).** Power Thesaurus now answers non-browser clients with a Cloudflare bot check (HTTP 403), so this workflow can no longer fetch results. The 403 was seen from two different Macs and on Alfred 6, and it comes from the site, not from the workflow. Getting past a bot check is not something this project will do, so it is no longer maintained.
+> **Retired (Nov 2026).** Power Thesaurus now answers non-browser clients with a Cloudflare bot check (HTTP 403), so this workflow can no longer fetch results. Getting past a bot check is not something this project will do, so it is no longer maintained.
 >
-> The Python 3 / Alfred 5 port on this branch works against a stand-in API and is kept for reference (the tests pass); it just has nothing to talk to. If you need a thesaurus in Alfred, look for another workflow in the Alfred gallery, or build on a source that allows scripts, such as the free [Datamuse API](https://www.datamuse.com/api/) (`rel_syn` / `rel_ant`).
+> The Python 3 / Alfred 5 port on this branch works against a stand-in API and is kept for reference (the tests pass); it just has nothing to talk to. If you need a thesaurus in Alfred, look for another workflow in the Alfred gallery.
 
 Search for synonyms and antonyms on [Power Thesaurus](https://www.powerthesaurus.org) from [Alfred 5](https://www.alfredapp.com/).
 
